@@ -1,1 +1,4 @@
-# Clipper
+# ClipForge Pro native Android prototype
+Android 10+, no internet permission. Import local video, rank candidate clips using sampled visual changes, preview, edit timestamps, export vertical H.264/AAC MP4 with optional static text. No automatic transcription, semantic AI, face tracking or virality prediction. No device test or compiled APK was possible in the authoring environment.
+
+Build with Android Studio (SDK 35, JDK 17, Gradle 8.9), or upload all project files including hidden .github folder into a private GitHub repository, enable Actions, and run Build Android APK. Download the artifact from the successful run, unzip and install the debug APK on Android. Free GitHub Actions quota and network access required. Build success is not verified. Keep the application open while exporting. Codec support and storage depend on device. Video files are not uploaded by the app.
